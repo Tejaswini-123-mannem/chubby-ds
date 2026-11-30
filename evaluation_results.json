@@ -1,0 +1,746 @@
+{
+  "environment": {
+    "kernel": "6.14.0-35-generic",
+    "architecture": "x86_64",
+    "python": "3.12.3"
+  },
+  "replicas": 3,
+  "base_port": 19500,
+  "workload_lease_ms": 120000,
+  "lease_demo_ms": 5000,
+  "hold_ms": 5,
+  "busy_retry_ms": 5,
+  "leader_poll_ms": 50,
+  "correctness": {
+    "lock": [
+      "A acquires: 1",
+      "B tries to acquire: busy",
+      "B tries to release: denied",
+      "A releases: released",
+      "B acquires: 2"
+    ],
+    "sessions": [
+      "A opens at lease revision 1",
+      "B opens a session",
+      "A acquires config with token 1",
+      "A retries and gets the original token 1",
+      "A reused request ID with different input is rejected",
+      "A also acquires jobs, which has its own token counter",
+      "B finds config busy",
+      "A renews to lease revision 2",
+      "Expiry for revision 1 leaves A active",
+      "A still owns config",
+      "Expiry at revision 2 frees A's locks",
+      "Expired A cannot acquire with a fresh request",
+      "B acquires config with token 2",
+      "B acquires jobs with token 2"
+    ],
+    "fencing": [
+      "A gets token 1 and pauses",
+      "A expires and B writes with token 2",
+      "A resumes with token 1. Its write is rejected and B's value remains"
+    ],
+    "crash_restart_quorum": [
+      "Replica 3 committed A's acquisition with token 1",
+      "Replica 1 preserved A's grant and issued token 2 to B",
+      "Replica 1 wrote a snapshot to disk",
+      "The isolated replica could not acknowledge a new grant",
+      "After all replicas restarted, B still owned config and the next grant was token 3"
+    ],
+    "leases": [
+      "A survived failover, stopped renewing, and expired. B acquired token 2"
+    ],
+    "files": [
+      "A committed write woke the watcher. Retrying the write kept version 2",
+      "After reconnecting, the watcher caught up from version 2 to version 25",
+      "A lone replica refused reads. After restart, the cluster recovered file version 25",
+      "Six concurrent writes each received their own version"
+    ],
+    "partition": [
+      "Isolated replica 3 refused a grant. Majority elected 1, issued token 2, and the old leader rejoined as a follower"
+    ],
+    "paused_writer": [
+      "Write accepted",
+      "Paused A expired. B wrote with token 2. Resumed A's token 1 was rejected"
+    ]
+  },
+  "acquisition": {
+    "uncontended": {
+      "clients": 1,
+      "acquisitions_per_client": 30,
+      "busy_responses": 0,
+      "samples": 30,
+      "median_ms": 91.0019985,
+      "p95_ms": 93.190534,
+      "workers": [
+        {
+          "acquisitions": [
+            {
+              "ms": 9.257179,
+              "token": 1
+            },
+            {
+              "ms": 91.947012,
+              "token": 2
+            },
+            {
+              "ms": 90.896334,
+              "token": 3
+            },
+            {
+              "ms": 88.986437,
+              "token": 4
+            },
+            {
+              "ms": 91.064682,
+              "token": 5
+            },
+            {
+              "ms": 91.752083,
+              "token": 6
+            },
+            {
+              "ms": 90.960336,
+              "token": 7
+            },
+            {
+              "ms": 87.979734,
+              "token": 8
+            },
+            {
+              "ms": 91.131604,
+              "token": 9
+            },
+            {
+              "ms": 91.05524,
+              "token": 10
+            },
+            {
+              "ms": 90.92075,
+              "token": 11
+            },
+            {
+              "ms": 90.024967,
+              "token": 12
+            },
+            {
+              "ms": 90.98828,
+              "token": 13
+            },
+            {
+              "ms": 91.942052,
+              "token": 14
+            },
+            {
+              "ms": 93.190534,
+              "token": 15
+            },
+            {
+              "ms": 90.976328,
+              "token": 16
+            },
+            {
+              "ms": 90.95937,
+              "token": 17
+            },
+            {
+              "ms": 90.116113,
+              "token": 18
+            },
+            {
+              "ms": 91.911728,
+              "token": 19
+            },
+            {
+              "ms": 88.968826,
+              "token": 20
+            },
+            {
+              "ms": 90.772993,
+              "token": 21
+            },
+            {
+              "ms": 94.08074,
+              "token": 22
+            },
+            {
+              "ms": 89.996206,
+              "token": 23
+            },
+            {
+              "ms": 91.100402,
+              "token": 24
+            },
+            {
+              "ms": 91.015717,
+              "token": 25
+            },
+            {
+              "ms": 91.109502,
+              "token": 26
+            },
+            {
+              "ms": 90.049524,
+              "token": 27
+            },
+            {
+              "ms": 91.034043,
+              "token": 28
+            },
+            {
+              "ms": 91.036472,
+              "token": 29
+            },
+            {
+              "ms": 91.920024,
+              "token": 30
+            }
+          ],
+          "busy_responses": 0
+        }
+      ]
+    },
+    "contended": {
+      "clients": 4,
+      "acquisitions_per_client": 30,
+      "busy_responses": 349,
+      "samples": 120,
+      "median_ms": 363.9128555,
+      "p95_ms": 474.894684,
+      "workers": [
+        {
+          "acquisitions": [
+            {
+              "ms": 474.894684,
+              "token": 5
+            },
+            {
+              "ms": 182.041457,
+              "token": 7
+            },
+            {
+              "ms": 283.998179,
+              "token": 10
+            },
+            {
+              "ms": 471.182246,
+              "token": 15
+            },
+            {
+              "ms": 183.891943,
+              "token": 17
+            },
+            {
+              "ms": 359.90817,
+              "token": 21
+            },
+            {
+              "ms": 362.009359,
+              "token": 25
+            },
+            {
+              "ms": 367.979467,
+              "token": 29
+            },
+            {
+              "ms": 464.881189,
+              "token": 34
+            },
+            {
+              "ms": 366.070144,
+              "token": 38
+            },
+            {
+              "ms": 369.069494,
+              "token": 42
+            },
+            {
+              "ms": 367.130037,
+              "token": 46
+            },
+            {
+              "ms": 366.007257,
+              "token": 50
+            },
+            {
+              "ms": 270.898836,
+              "token": 53
+            },
+            {
+              "ms": 369.239018,
+              "token": 57
+            },
+            {
+              "ms": 365.826297,
+              "token": 61
+            },
+            {
+              "ms": 460.838811,
+              "token": 66
+            },
+            {
+              "ms": 273.104757,
+              "token": 69
+            },
+            {
+              "ms": 732.011853,
+              "token": 76
+            },
+            {
+              "ms": 532.006794,
+              "token": 82
+            },
+            {
+              "ms": 372.042838,
+              "token": 86
+            },
+            {
+              "ms": 362.996327,
+              "token": 90
+            },
+            {
+              "ms": 360.886439,
+              "token": 94
+            },
+            {
+              "ms": 365.877406,
+              "token": 98
+            },
+            {
+              "ms": 375.156962,
+              "token": 102
+            },
+            {
+              "ms": 363.966881,
+              "token": 106
+            },
+            {
+              "ms": 362.865815,
+              "token": 110
+            },
+            {
+              "ms": 273.73784,
+              "token": 113
+            },
+            {
+              "ms": 280.933451,
+              "token": 116
+            },
+            {
+              "ms": 184.143558,
+              "token": 118
+            }
+          ],
+          "busy_responses": 91
+        },
+        {
+          "acquisitions": [
+            {
+              "ms": 0.643573,
+              "token": 1
+            },
+            {
+              "ms": 288.922069,
+              "token": 4
+            },
+            {
+              "ms": 549.862451,
+              "token": 9
+            },
+            {
+              "ms": 391.000677,
+              "token": 13
+            },
+            {
+              "ms": 552.056312,
+              "token": 19
+            },
+            {
+              "ms": 364.928215,
+              "token": 23
+            },
+            {
+              "ms": 360.109772,
+              "token": 27
+            },
+            {
+              "ms": 266.189482,
+              "token": 30
+            },
+            {
+              "ms": 271.928439,
+              "token": 33
+            },
+            {
+              "ms": 360.884295,
+              "token": 37
+            },
+            {
+              "ms": 361.992594,
+              "token": 41
+            },
+            {
+              "ms": 367.133131,
+              "token": 45
+            },
+            {
+              "ms": 365.04305,
+              "token": 49
+            },
+            {
+              "ms": 268.9419,
+              "token": 52
+            },
+            {
+              "ms": 360.919053,
+              "token": 56
+            },
+            {
+              "ms": 366.918975,
+              "token": 60
+            },
+            {
+              "ms": 359.174633,
+              "token": 64
+            },
+            {
+              "ms": 372.126432,
+              "token": 68
+            },
+            {
+              "ms": 378.093214,
+              "token": 72
+            },
+            {
+              "ms": 272.917495,
+              "token": 75
+            },
+            {
+              "ms": 429.83994,
+              "token": 80
+            },
+            {
+              "ms": 365.892817,
+              "token": 84
+            },
+            {
+              "ms": 388.891423,
+              "token": 88
+            },
+            {
+              "ms": 355.001129,
+              "token": 92
+            },
+            {
+              "ms": 362.115558,
+              "token": 96
+            },
+            {
+              "ms": 358.857288,
+              "token": 100
+            },
+            {
+              "ms": 366.162797,
+              "token": 104
+            },
+            {
+              "ms": 373.950928,
+              "token": 108
+            },
+            {
+              "ms": 268.997046,
+              "token": 111
+            },
+            {
+              "ms": 271.958968,
+              "token": 114
+            }
+          ],
+          "busy_responses": 86
+        },
+        {
+          "acquisitions": [
+            {
+              "ms": 1216.886258,
+              "token": 11
+            },
+            {
+              "ms": 288.090395,
+              "token": 14
+            },
+            {
+              "ms": 362.968144,
+              "token": 18
+            },
+            {
+              "ms": 365.807538,
+              "token": 22
+            },
+            {
+              "ms": 360.930013,
+              "token": 26
+            },
+            {
+              "ms": 460.008123,
+              "token": 31
+            },
+            {
+              "ms": 365.005434,
+              "token": 35
+            },
+            {
+              "ms": 366.969658,
+              "token": 39
+            },
+            {
+              "ms": 374.107326,
+              "token": 43
+            },
+            {
+              "ms": 370.025827,
+              "token": 47
+            },
+            {
+              "ms": 732.061034,
+              "token": 54
+            },
+            {
+              "ms": 368.023419,
+              "token": 58
+            },
+            {
+              "ms": 368.950194,
+              "token": 62
+            },
+            {
+              "ms": 267.836776,
+              "token": 65
+            },
+            {
+              "ms": 457.095476,
+              "token": 70
+            },
+            {
+              "ms": 275.104234,
+              "token": 73
+            },
+            {
+              "ms": 365.951282,
+              "token": 77
+            },
+            {
+              "ms": 347.89608,
+              "token": 81
+            },
+            {
+              "ms": 360.004235,
+              "token": 85
+            },
+            {
+              "ms": 365.082863,
+              "token": 89
+            },
+            {
+              "ms": 362.898494,
+              "token": 93
+            },
+            {
+              "ms": 362.127405,
+              "token": 97
+            },
+            {
+              "ms": 363.030977,
+              "token": 101
+            },
+            {
+              "ms": 361.924563,
+              "token": 105
+            },
+            {
+              "ms": 371.996163,
+              "token": 109
+            },
+            {
+              "ms": 272.981736,
+              "token": 112
+            },
+            {
+              "ms": 288.052751,
+              "token": 115
+            },
+            {
+              "ms": 183.05991,
+              "token": 117
+            },
+            {
+              "ms": 180.034638,
+              "token": 119
+            },
+            {
+              "ms": 92.957677,
+              "token": 120
+            }
+          ],
+          "busy_responses": 95
+        },
+        {
+          "acquisitions": [
+            {
+              "ms": 92.839713,
+              "token": 2
+            },
+            {
+              "ms": 84.042429,
+              "token": 3
+            },
+            {
+              "ms": 274.069331,
+              "token": 6
+            },
+            {
+              "ms": 183.009959,
+              "token": 8
+            },
+            {
+              "ms": 369.895541,
+              "token": 12
+            },
+            {
+              "ms": 365.133344,
+              "token": 16
+            },
+            {
+              "ms": 368.11536,
+              "token": 20
+            },
+            {
+              "ms": 356.141073,
+              "token": 24
+            },
+            {
+              "ms": 360.994645,
+              "token": 28
+            },
+            {
+              "ms": 358.980145,
+              "token": 32
+            },
+            {
+              "ms": 363.953725,
+              "token": 36
+            },
+            {
+              "ms": 363.99581,
+              "token": 40
+            },
+            {
+              "ms": 366.004469,
+              "token": 44
+            },
+            {
+              "ms": 363.871986,
+              "token": 48
+            },
+            {
+              "ms": 277.976658,
+              "token": 51
+            },
+            {
+              "ms": 369.934209,
+              "token": 55
+            },
+            {
+              "ms": 357.776725,
+              "token": 59
+            },
+            {
+              "ms": 370.865087,
+              "token": 63
+            },
+            {
+              "ms": 371.049729,
+              "token": 67
+            },
+            {
+              "ms": 367.142581,
+              "token": 71
+            },
+            {
+              "ms": 263.97317,
+              "token": 74
+            },
+            {
+              "ms": 367.95309,
+              "token": 78
+            },
+            {
+              "ms": 20.477415,
+              "token": 79
+            },
+            {
+              "ms": 368.094359,
+              "token": 83
+            },
+            {
+              "ms": 375.114024,
+              "token": 87
+            },
+            {
+              "ms": 361.132665,
+              "token": 91
+            },
+            {
+              "ms": 360.873373,
+              "token": 95
+            },
+            {
+              "ms": 368.126866,
+              "token": 99
+            },
+            {
+              "ms": 362.892224,
+              "token": 103
+            },
+            {
+              "ms": 374.044943,
+              "token": 107
+            }
+          ],
+          "busy_responses": 77
+        }
+      ]
+    }
+  },
+  "failover": {
+    "samples": 5,
+    "median_ms": 1998.0813669999407,
+    "p95_ms": 2121.691798000029,
+    "trials": [
+      {
+        "ms": 1898.6074730000837,
+        "previous_leader": 1,
+        "replacement_leader": 3
+      },
+      {
+        "ms": 1992.8240459994413,
+        "previous_leader": 2,
+        "replacement_leader": 3
+      },
+      {
+        "ms": 1998.0813669999407,
+        "previous_leader": 2,
+        "replacement_leader": 3
+      },
+      {
+        "ms": 2062.1266899997863,
+        "previous_leader": 1,
+        "replacement_leader": 3
+      },
+      {
+        "ms": 2121.691798000029,
+        "previous_leader": 2,
+        "replacement_leader": 1
+      }
+    ]
+  }
+}
