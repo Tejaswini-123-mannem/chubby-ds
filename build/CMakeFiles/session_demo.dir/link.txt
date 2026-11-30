@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/session_demo.dir/link.d CMakeFiles/session_demo.dir/session_demo.cpp.o -o session_demo

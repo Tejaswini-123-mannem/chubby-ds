@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/resource_write.dir/link.d CMakeFiles/resource_write.dir/resource_write.cpp.o -o resource_write

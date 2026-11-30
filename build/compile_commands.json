@@ -1,0 +1,344 @@
+[
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/c++   -std=c++17 -o CMakeFiles/lock_demo.dir/lock_demo.cpp.o -c /home/tejaswini/Documents/distri/chubb-c++/lock_demo.cpp",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/lock_demo.cpp",
+  "output": "CMakeFiles/lock_demo.dir/lock_demo.cpp.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/c++   -std=c++17 -o CMakeFiles/session_demo.dir/session_demo.cpp.o -c /home/tejaswini/Documents/distri/chubb-c++/session_demo.cpp",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/session_demo.cpp",
+  "output": "CMakeFiles/session_demo.dir/session_demo.cpp.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/c++   -std=c++17 -o CMakeFiles/resource_write.dir/resource_write.cpp.o -c /home/tejaswini/Documents/distri/chubb-c++/resource_write.cpp",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/resource_write.cpp",
+  "output": "CMakeFiles/resource_write.dir/resource_write.cpp.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/c++   -std=c++17 -o CMakeFiles/fencing_demo.dir/fencing_demo.cpp.o -c /home/tejaswini/Documents/distri/chubb-c++/fencing_demo.cpp",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/fencing_demo.cpp",
+  "output": "CMakeFiles/fencing_demo.dir/fencing_demo.cpp.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/byte.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/byte.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/byte.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/byte.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/client.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/client.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/client.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/client.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/compress.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/compress.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/compress.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/compress.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/configuration.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/configuration.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/configuration.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/configuration.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/convert.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/convert.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/convert.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/convert.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/election.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/election.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/election.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/election.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/entry.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/entry.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/entry.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/entry.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/err.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/err.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/err.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/err.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/heap.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/heap.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/heap.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/heap.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/legacy.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/legacy.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/legacy.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/legacy.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/log.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/log.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/log.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/log.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/membership.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/membership.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/membership.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/membership.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/message.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/message.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/message.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/message.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/progress.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/progress.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/progress.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/progress.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/raft.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/raft.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/raft.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/raft.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/random.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/random.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/random.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/random.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/recv.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/recv.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/recv_append_entries.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_append_entries.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_append_entries.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/recv_append_entries.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/recv_append_entries_result.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_append_entries_result.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_append_entries_result.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/recv_append_entries_result.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/recv_install_snapshot.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_install_snapshot.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_install_snapshot.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/recv_install_snapshot.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/recv_request_vote.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_request_vote.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_request_vote.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/recv_request_vote.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/recv_request_vote_result.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_request_vote_result.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_request_vote_result.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/recv_request_vote_result.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/recv_timeout_now.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_timeout_now.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/recv_timeout_now.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/recv_timeout_now.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/replication.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/replication.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/replication.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/replication.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/restore.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/restore.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/restore.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/restore.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/snapshot.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/snapshot.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/snapshot.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/snapshot.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/state.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/state.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/state.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/state.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/syscall.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/syscall.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/syscall.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/syscall.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/timeout.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/timeout.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/timeout.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/timeout.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/tracing.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/tracing.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/tracing.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/tracing.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/trail.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/trail.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/trail.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/trail.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_append.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_append.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_append.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_append.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_encoding.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_encoding.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_encoding.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_encoding.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_finalize.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_finalize.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_finalize.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_finalize.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_fs.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_fs.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_fs.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_fs.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_ip.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_ip.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_ip.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_ip.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_list.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_list.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_list.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_list.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_metadata.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_metadata.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_metadata.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_metadata.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_os.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_os.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_os.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_os.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_prepare.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_prepare.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_prepare.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_prepare.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_recv.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_recv.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_recv.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_recv.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_segment.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_segment.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_segment.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_segment.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_send.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_send.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_send.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_send.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_snapshot.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_snapshot.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_snapshot.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_snapshot.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_tcp.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_tcp.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_tcp.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_tcp.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_tcp_connect.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_tcp_connect.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_tcp_connect.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_tcp_connect.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_tcp_listen.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_tcp_listen.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_tcp_listen.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_tcp_listen.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_truncate.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_truncate.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_truncate.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_truncate.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/cc -DHAVE_LINUX_AIO_ABI_H=1 -DV0_ENABLED -D_GNU_SOURCE -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include  -o CMakeFiles/chubby_raft.dir/raft-source/src/uv_writer.c.o -c /home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_writer.c",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/src/uv_writer.c",
+  "output": "CMakeFiles/chubby_raft.dir/raft-source/src/uv_writer.c.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/c++  -I/home/tejaswini/Documents/distri/chubb-c++/build/raft-source/include -isystem /home/tejaswini/Documents/distri/chubb-c++/build/headers  -o CMakeFiles/chubby_replica.dir/replica.cpp.o -c /home/tejaswini/Documents/distri/chubb-c++/replica.cpp",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/replica.cpp",
+  "output": "CMakeFiles/chubby_replica.dir/replica.cpp.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/c++  -isystem /home/tejaswini/Documents/distri/chubb-c++/build/headers  -o CMakeFiles/chubby_cli.dir/chubby_cli.cpp.o -c /home/tejaswini/Documents/distri/chubb-c++/chubby_cli.cpp",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/chubby_cli.cpp",
+  "output": "CMakeFiles/chubby_cli.dir/chubby_cli.cpp.o"
+},
+{
+  "directory": "/home/tejaswini/Documents/distri/chubb-c++/build",
+  "command": "/usr/bin/c++  -isystem /home/tejaswini/Documents/distri/chubb-c++/build/headers  -o CMakeFiles/lock_workload.dir/lock_workload.cpp.o -c /home/tejaswini/Documents/distri/chubb-c++/lock_workload.cpp",
+  "file": "/home/tejaswini/Documents/distri/chubb-c++/lock_workload.cpp",
+  "output": "CMakeFiles/lock_workload.dir/lock_workload.cpp.o"
+}
+]

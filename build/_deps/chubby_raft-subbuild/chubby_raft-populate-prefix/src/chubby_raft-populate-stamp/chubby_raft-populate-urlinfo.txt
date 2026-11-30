@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=/tmp/chubby-ide-cmake/cmake/data/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/download-chubby_raft-populate.cmake;COMMAND;/tmp/chubby-ide-cmake/cmake/data/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/verify-chubby_raft-populate.cmake;COMMAND;/tmp/chubby-ide-cmake/cmake/data/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/extract-chubby_raft-populate.cmake
+source_dir=/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-src
+work_dir=/home/tejaswini/Documents/distri/chubb-c++/build/_deps
+url(s)=https://codeload.github.com/cowsql/raft/tar.gz/refs/tags/v0.22.1
+hash=SHA256=385f91a0b542ebe8b81c8f8500310dcd575fd028ea0cd2ede8807fa920dcf604
+      no_extract=
+

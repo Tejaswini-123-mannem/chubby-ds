@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/CMakeFiles/chubby_raft-populate"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/CMakeFiles/chubby_raft-populate.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/CMakeFiles/chubby_raft-populate-complete.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-build.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-configure.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-download.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-install.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-mkdir.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-patch.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-test.rule"
+		},
+		{
+			"file" : "/home/tejaswini/Documents/distri/chubb-c++/build/_deps/chubby_raft-subbuild/chubby_raft-populate-prefix/src/chubby_raft-populate-stamp/chubby_raft-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"chubby_raft-populate"
+		],
+		"name" : "chubby_raft-populate"
+	}
+}
